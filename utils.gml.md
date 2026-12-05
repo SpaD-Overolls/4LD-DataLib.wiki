@@ -20,6 +20,9 @@ returns the value of ``struct`` at ``key``, or the specified ``fallback`` if ``s
 same as variable_struct_get_names(struct)
 
 # Stat-related functions
+DataLib makes it so the stats are stored within the data entries.
+
+Example of "stats" include "DeathRecord" and "SalvageRecord".
 ## stat_add(data, stat, value = 1, class = "Character")
 adds ``value`` to the ``data``'s ``stat`` field in its stats.
 
@@ -41,6 +44,7 @@ returns the ``stat`` of ``data``, or the specified ``fallback`` if ``data`` does
 
 
 # Sticker functions
+Stickers are treated as "stats", however DataLib provides specialized functions for working with them for convenience.
 ## sticker_get(data, prefix = false, global_lookup = true)
 retrieves current sticker for ``data``.
 ``prefix`` is used to specify the sticker type (``false`` = Animatronic sticker, ``true`` = Guard sticker, any string = the sticker of that string's type).
