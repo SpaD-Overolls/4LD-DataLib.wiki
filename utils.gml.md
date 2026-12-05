@@ -16,6 +16,8 @@ same as ``variable_struct_set(struct, key, value)``
 returns the value of ``struct`` at ``key``, or the specified ``fallback`` if ``struct`` doesn't have ``key``
 
 
+## struct_keys(struct)
+same as variable_struct_get_names(struct)
 
 # Stat-related functions
 ## stat_add(data, stat, value = 1, class = "Character")
