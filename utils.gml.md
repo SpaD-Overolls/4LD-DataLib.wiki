@@ -42,6 +42,7 @@ returns the ``stat`` of ``data``, or the specified ``fallback`` if ``data`` does
 ## sticker_get(data, prefix = false, global_lookup = true)
 retrieves current sticker for ``data``.
 ``prefix`` is used to specify the sticker type (``false`` = Animatronic sticker, ``true`` = Guard sticker, any string = the sticker of that string's type).
+
 ``global_lookup`` is used to determine how a numeric data entry reference is resolved (``true`` = use absolute ID, ``false`` = use relative ID withing ``prefix``'s type array)
 
 
@@ -49,6 +50,7 @@ retrieves current sticker for ``data``.
 ## sticker_set(data, value = -1, prefix = false, global_lookup = true)
 sets current sticker for ``data`` to ``value``.
 ``prefix`` is used to specify the sticker type (``false`` = Animatronic sticker, ``true`` = Guard sticker, any string = the sticker of that string's type).
+
 ``global_lookup`` is used to determine how a numeric data entry reference is resolved (``true`` = use absolute ID, ``false`` = use relative ID withing ``prefix``'s type array)
 
 
