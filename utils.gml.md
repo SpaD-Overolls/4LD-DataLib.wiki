@@ -45,7 +45,7 @@ returns the ``stat`` of ``data``, or the specified ``fallback`` if ``data`` does
 
 # Sticker functions
 Stickers are treated as "stats", however DataLib provides specialized functions for working with them for convenience.
-## sticker_get(data, prefix = false, global_lookup = true)
+## sticker_get(data, prefix = "", global_lookup = true)
 retrieves current sticker for ``data``.
 ``prefix`` is used to specify the sticker type (``false`` = Animatronic sticker, ``true`` = Guard sticker, any string = the sticker of that string's type).
 
@@ -53,7 +53,7 @@ retrieves current sticker for ``data``.
 
 
 
-## sticker_set(data, value = -1, prefix = false, global_lookup = true)
+## sticker_set(data, value = -1, prefix = "", global_lookup = true)
 sets current sticker for ``data`` to ``value``.
 ``prefix`` is used to specify the sticker type (``false`` = Animatronic sticker, ``true`` = Guard sticker, any string = the sticker of that string's type).
 
