@@ -45,19 +45,17 @@ returns the ``stat`` of ``data``, or the specified ``fallback`` if ``data`` does
 
 # Sticker functions
 Stickers are treated as "stats", however DataLib provides specialized functions for working with them for convenience.
-## sticker_get(data, prefix = "", global_lookup = true)
+## function sticker_get(data, class = "Character")
 retrieves current sticker for ``data``.
-``prefix`` is used to specify the sticker type (``false`` = Animatronic sticker, ``true`` = Guard sticker, any string = the sticker of that string's type).
 
-``global_lookup`` is used to determine how a numeric data entry reference is resolved (``true`` = use absolute ID, ``false`` = use relative ID withing ``prefix``'s type array)
-
+``class`` is used to resolve target data entry if ``data`` is a numeric ID.
 
 
-## sticker_set(data, value = -1, prefix = "", global_lookup = true)
+
+## sticker_set(data, value, class = "Character")
 sets current sticker for ``data`` to ``value``.
-``prefix`` is used to specify the sticker type (``false`` = Animatronic sticker, ``true`` = Guard sticker, any string = the sticker of that string's type).
 
-``global_lookup`` is used to determine how a numeric data entry reference is resolved (``true`` = use absolute ID, ``false`` = use relative ID withing ``prefix``'s type array)
+``class`` is used to resolve target data entry if ``data`` is a numeric ID.
 
 
 
