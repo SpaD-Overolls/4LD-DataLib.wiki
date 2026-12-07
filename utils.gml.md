@@ -76,6 +76,11 @@ determines if ``data`` consists in ``group``.
 ``class`` is used to resolve target data entry if ``data`` is a numeric ID.
 
 
+## has_tag(data, tag, class = "Character")
+determines if ``data`` has ``tag``.
+
+``class`` is used to resolve target data entry if ``data`` is a numeric ID.
+
 
 ## is_unlocked(data, class = "Character")
 returns ``true`` if the specified ``data`` is unlocked.
