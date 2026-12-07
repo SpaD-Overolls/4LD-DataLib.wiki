@@ -48,6 +48,11 @@ Examples of stats are ``DeathRecord`` and ``EndlessStickers``.
 
 ``PermData`` is intended for use by mods, as DataLib itself does not require a field like this.
 
+## RunData
+``(struct) entry.RunData`` - arbitrary data that has to be saved with the current run.
+
+This field is saved/loaded with the current run, regardless of the mode (FB3/4LD). It's always empty for Custom Night.
+
 # Character
 Character-exclusive fields consist mostly of things the vanilla game usually retrieves through dedicated GlobalScripts.
 
