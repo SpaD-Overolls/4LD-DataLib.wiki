@@ -74,6 +74,20 @@ Used for Archie's "Freddy or Not?".
 
 Used for Extras, character sorting and Archie's "Freddy or Not?".
 
+## ExtrasDesc
+``(array[string]) entry.ExtrasDesc`` - the character's Extras description and dev notes.
+
+## ExtrasRender
+``(sprite) entry.ExtrasRender`` - the character's fullbody render for the Extras.
+
+## VA
+``(string) entry.VA`` - the voice actor(s) credited in Extras for voicing the character.
+
+## AnimatronicSet
+``(string) entry.AnimatronicSet`` - unused but populated vanilla field.
+
+It is advised to populate similar unused fields in case other mods do something with them.
+
 ## Object
 ``(object) entry.Object`` - animatronic object used for office gameplay.
 
