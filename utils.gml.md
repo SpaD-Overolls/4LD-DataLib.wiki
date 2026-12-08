@@ -66,8 +66,7 @@ sets all AI levels to 0.
 
 
 ## value_or_method(value)
-if ``value`` is a method, returns the result of ``value()``, otherwise returns ``value``
-
+if ``value`` is a method, returns the result of ``value()``(forwarding all extra arguments into it), otherwise returns ``value``.
 
 
 ## in_group(data, group, class = "Character")
